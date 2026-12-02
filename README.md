@@ -1,6 +1,6 @@
-# \<p align="center">Harshita Yaduwanshi\</p>
+# <p align="center">Harshita Yaduwanshi</p>
 
-## \<p align="center">Python Developer • Backend Development • AI Enthusiast\</p>
+## <p align="center">Python Developer • Backend Development • AI Enthusiast</p>
 
 ---
 
