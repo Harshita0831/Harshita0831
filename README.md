@@ -37,4 +37,4 @@ tools       : Git | GitHub | VS Code | Jupyter Notebook
 
 |  |  |
 |:---:|:---|
-| <img src="https://media.tenor.com/2uyENRmiUt0AAAAC/cat-computer.gif" width="130" alt="Computer cat"/> | **email** : [harshita31yaduwanshi@gmail.com](mailto:harshita31yaduwanshi@gmail.com)<br/>**linkedin** : [linkedin.com/in/harshita-yaduwanshi](https://www.linkedin.com/in/harshita-yaduwanshi)<br/>**github** : [github.com/Harshita0831](https://github.com/Harshita0831)<br/>**mobile** : +91-8319399804 |
+| <img src="https://media.tenor.com/2uyENRmiUt0AAAAC/cat-computer.gif" width="130" alt="Computer cat"/> | **email** : [harshita31yaduwanshi@gmail.com](mailto:harshita31yaduwanshi@gmail.com)<br/>**linkedin** : [linkedin.com/in/harshita-yaduwanshi](https://www.linkedin.com/in/harshita-yaduwanshi)<br/>**github** : [github.com/Harshita0831](https://github.com/Harshita0831)<br/>|
