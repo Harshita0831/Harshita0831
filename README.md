@@ -1,8 +1,6 @@
-# Harshita Yaduwanshi
+# \<p align="center">Harshita Yaduwanshi\</p>
 
-## Python Developer • Backend Development • AI Enthusiast
-
-<br/>
+## \<p align="center">Python Developer • Backend Development • AI Enthusiast\</p>
 
 ---
 
@@ -30,15 +28,15 @@ tools       : Git | GitHub | VS Code | Jupyter Notebook
 
 ### `stats`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Harshita0831&show_icons=true&theme=default&hide_border=true" height="180" />
-  <img src="https://streak-stats.demolab.com?user=Harshita0831&theme=default&hide_border=true" height="180" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Harshita0831&show_icons=true&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api?username=Harshita0831\&show_icons=true\&theme=default\&hide_border=true)" height="180" />
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Harshita0831&theme=default&hide_border=true](https://streak-stats.demolab.com?user=Harshita0831\&theme=default\&hide_border=true)" height="180" />
+\</p>
 
 ---
 
 ### `contacts`
 
-|  |  |
-|:---:|:---|
-| <img src="https://media.tenor.com/2uyENRmiUt0AAAAC/cat-computer.gif" width="130" alt="Computer cat"/> | **email** : [harshita31yaduwanshi@gmail.com](mailto:harshita31yaduwanshi@gmail.com)<br/>**linkedin** : [linkedin.com/in/harshita-yaduwanshi](https://www.linkedin.com/in/harshita-yaduwanshi)<br/>**github** : [github.com/Harshita0831](https://github.com/Harshita0831)<br/>**mobile** : +91-8319399804 |
+|                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                               |
+| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| \<img src="[https://media.tenor.com/2uyENRmiUt0AAAAC/cat-computer.gif](https://media.tenor.com/2uyENRmiUt0AAAAC/cat-computer.gif)" width="130" alt="Computer cat"/> | **email** : [harshita31yaduwanshi@gmail.com](mailto\:harshita31yaduwanshi@gmail.com)<br>**linkedin** : [linkedin.com/in/harshita-yaduwanshi](https://www.linkedin.com/in/harshita-yaduwanshi)<br>**github** : [github.com/Harshita0831](https://github.com/Harshita0831)<br>**portfolio** : [Add your portfolio link here](#) |
